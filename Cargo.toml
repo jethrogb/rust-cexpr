@@ -9,9 +9,6 @@ documentation = "https://docs.rs/cexpr/"
 repository = "https://github.com/jethrogb/rust-cexpr"
 keywords = ["C","expression","parser"]
 
-[badges]
-travis-ci = { repository = "jethrogb/rust-cexpr" }
-
 [dependencies]
 nom = { version = "7", default-features = false, features = ["std"] }
 
